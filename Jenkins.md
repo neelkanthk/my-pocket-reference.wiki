@@ -1,4 +1,4 @@
-# Installation instructions on Ubuntu 22.04
+# Install Jenkins on Ubuntu 22.04
 
 ## Installation of Java
 
