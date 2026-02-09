@@ -136,3 +136,37 @@ In your Jenkinsfile (optional):
         `sh 'docker system prune -af || true'`
     `}`
 `}`
+
+## COMPLETE DOCKER RESET (from scratch)
+
+1. Stop ALL running containers
+`docker stop $(docker ps -aq) 2>/dev/null || true`
+
+2. Remove ALL containers
+`docker rm $(docker ps -aq) 2>/dev/null || true`
+
+3. Remove ALL volumes (THIS DELETES DATABASE DATA)
+`docker volume rm $(docker volume ls -q) 2>/dev/null || true`
+
+4. Verify: `docker volume ls` # should be empty
+
+5. Remove ALL custom networks
+`docker network rm $(docker network ls -q) 2>/dev/null || true`
+
+6. Remove ALL images
+`docker rmi $(docker images -aq) 2>/dev/null || true`
+
+7. Prune EVERYTHING (final cleanup)
+`docker system prune -a --volumes -f`
+
+8. Restart Docker daemon
+`sudo systemctl restart docker`
+
+9. Sanity Check (Must be empty)
+`docker ps -a        # no containers`
+`docker images       # no images`
+`docker volume ls    # no volumes`
+`docker network ls   # only default networks`
+
+10. Start Everything Fresh
+`docker compose up -d --build`
