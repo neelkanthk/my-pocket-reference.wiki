@@ -16,13 +16,7 @@ If the installation was successful, you should see an output similar to the foll
 
 ## Install Jenkins LTS release
 
-`sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc \`
-  `https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key`
-`echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]" \`
-  `https://pkg.jenkins.io/debian-stable binary/ | sudo tee \`
-  `/etc/apt/sources.list.d/jenkins.list > /dev/null`
-`sudo apt update`
-`sudo apt install jenkins`
+https://www.jenkins.io/doc/book/installing/linux/#debian-stable
 
 ## Test Jenkins version
 
