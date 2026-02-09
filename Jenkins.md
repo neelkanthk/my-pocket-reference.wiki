@@ -38,9 +38,9 @@ If the installation was successful, you should see an output similar to the foll
 
 # Uninstall Jenkins
 
-1. sudo systemctl stop jenkins
-2. sudo apt-get remove --purge jenkins
-3. sudo rm -rf /var/lib/jenkins
-4. sudo userdel jenkins
-5. sudo groupdel jenkins # (if groupdel command exists)
-6. sudo rm /etc/apt/sources.list.d/jenkins.list
+1. `sudo systemctl stop jenkins`
+2. `sudo apt-get remove --purge jenkins`
+3. `sudo rm -rf /var/lib/jenkins`
+4. `sudo userdel jenkins`
+5. `sudo groupdel jenkins` # (if groupdel command exists)
+6. `sudo rm /etc/apt/sources.list.d/jenkins.list`
