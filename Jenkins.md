@@ -35,3 +35,12 @@ If the installation was successful, you should see an output similar to the foll
 2. Start the Jenkins service: `sudo systemctl start jenkins`
 
 3. Check the status of the Jenkins service: `sudo systemctl status jenkins`
+
+# Uninstall Jenkins
+
+1. sudo systemctl stop jenkins
+2. sudo apt-get remove --purge jenkins
+3. sudo rm -rf /var/lib/jenkins
+4. sudo userdel jenkins
+5. sudo groupdel jenkins # (if groupdel command exists)
+6. sudo rm /etc/apt/sources.list.d/jenkins.list
