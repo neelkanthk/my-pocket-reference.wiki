@@ -5,7 +5,9 @@
 Update the Debian apt repositories, install OpenJDK 21, and check the installation using the following commands:
 
 `sudo apt update`
+
 `sudo apt install fontconfig openjdk-21-jre`
+
 `java -version`
 
 If the installation was successful, you should see an output similar to the following:
